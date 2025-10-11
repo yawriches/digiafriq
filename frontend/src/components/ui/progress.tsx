@@ -17,7 +17,7 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>(
     >
       <div
         className="h-full bg-[#ed874a] transition-all duration-300 ease-in-out"
-        style={{ width: `${Math.min(100, Math.max(0, value))}%` }}
+        style={{ width: Math.min(100, Math.max(0, value)) + "%" }}
       />
     </div>
   )
